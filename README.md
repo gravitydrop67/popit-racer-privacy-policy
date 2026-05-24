@@ -66,5 +66,5 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 
 If you have any questions or suggestions regarding this Privacy Policy, please feel free to contact us:
 
-* **Email:** [Your Support/Developer Email, e.g. support@gravitydrop.com]
-* **Developer Page:** [Your GitHub or Landing Page URL]
+* **Email:** [gravitydrop67@gmail.com]
+* **Developer Page:** https://gravitydrop67.github.io/popit-racer-privacy-policy/
